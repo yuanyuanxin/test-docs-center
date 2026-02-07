@@ -6,5 +6,13 @@
     "targetProduct": "wuji-hand",
     "targetSection": "existing-repo-user-guide",
     "languages": ["zh", "en"]
+  },
+  "test-code-repo": {
+    "url": "https://github.com/yuanyuanxin/test-code-repo",
+    "branch": "main",
+    "docsPath": "docs",
+    "targetProduct": "wuji-hand",
+    "targetSection": "test-code-repo-user-guide",
+    "languages": ["zh", "en"]
   }
 }

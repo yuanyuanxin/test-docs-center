@@ -11,6 +11,7 @@ on:
         type: choice
         options:
           - existing-repo
+          - test-code-repo
       branch:
         description: "PR 分支名"
         required: true
@@ -36,7 +37,7 @@ jobs:
         run: |
           set -euo pipefail
           case "$REPO_NAME" in
-            existing-repo) ;;
+            existing-repo|test-code-repo) ;;
             *) echo "Unsupported repo: $REPO_NAME"; exit 1 ;;
           esac
           if [[ -z "$PR_BRANCH" ]]; then
@@ -67,7 +68,8 @@ jobs:
             const branch = process.env.PR_BRANCH;
 
             const repoMap = {
-              'existing-repo': 'existing-repo'
+              'existing-repo': 'existing-repo',
+              'test-code-repo': 'test-code-repo'
             };
 
             const key = repoMap[repoName];
