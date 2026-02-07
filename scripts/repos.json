@@ -1,0 +1,10 @@
+{
+  "existing-repo": {
+    "url": "https://github.com/yuanyuanxin/existing-repo",
+    "branch": "main",
+    "docsPath": "docs",
+    "targetProduct": "wuji-hand",
+    "targetSection": "existing-repo-user-guide",
+    "languages": ["zh", "en"]
+  }
+}
